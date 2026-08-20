@@ -1,0 +1,6 @@
+{
+  "name": "Asia All Star Festival",
+  "description": "Premier international music and dance festival celebrating ASEAN excellence, rising star regional qualifiers, workshops, and grand final showcases.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
